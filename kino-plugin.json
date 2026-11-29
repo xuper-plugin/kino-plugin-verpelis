@@ -1,7 +1,8 @@
 {
   "id": "verpelis",
   "name": "VerPelis",
-  "version": "0.1.12",
+  "version": "0.1.13",
+  "telemetry": true,
   "apiVersion": 30,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -78,6 +79,6 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "af4054e5c25a9ab1e9d698330e21eb0c21be9a7b47ba55628bb39d9ba6a076738bb52c6c9543dbd75c8b018b83c99a2b3ad19955609f9cd107ffd77c4ce2d10a"
+    "value": "39ef3dfc32e20f0c45adc7696fb5671d98b666c9caf7552bee9273432b7675b5c8f045a1f150d301cdb20f7a4cc30a1d33cad9c938969cc0780ee0f889799a08"
   }
 }
