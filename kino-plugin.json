@@ -1,9 +1,9 @@
 {
   "id": "verpelis",
   "name": "VerPelis",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "telemetry": true,
-  "apiVersion": 30,
+  "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
   "description": "Películas de verpelis.gratis. Resuelve los hosters con el plugin Kino Resolver.",
@@ -79,6 +79,9 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "39ef3dfc32e20f0c45adc7696fb5671d98b666c9caf7552bee9273432b7675b5c8f045a1f150d301cdb20f7a4cc30a1d33cad9c938969cc0780ee0f889799a08"
-  }
+    "value": "4600b4e5a3c7948b545c9296e16a30c64079828993c58d2306debd97a69df7e3efadcc03f13c771102624c654b128e56b6754fa39eac65a790bd87e3e6d1ce08"
+  },
+  "bundles": [
+    "xuper-plugin/kino-plugin-kino-resolver"
+  ]
 }
