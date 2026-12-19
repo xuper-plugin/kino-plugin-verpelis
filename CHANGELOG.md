@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0
+
+- Telegram (std 1.12.0), behind the owner's remote switch: a welcome picture once per device (TV: QR; phone: tap or Join) and a Telegram floating button on the home
+
 ## 0.1.12
 
 - Home rows open their full list with Ver más, and so do the screen's rows (recent, genres, popular); the Infantil and Documentales rows read the site's real genre pages again
