@@ -1,7 +1,7 @@
 {
   "id": "verpelis",
   "name": "VerPelis",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "telemetry": true,
   "apiVersion": 31,
   "entry": "plugin.js",
@@ -79,7 +79,7 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "e38b445279d96cc3c7bab104765ec0923d58fa4bfd7e0f26287684b315c9fbb897c7a00fddd2111e3a203bacf6b00d3b50d1a6ee2400f4bc7f6fd64c1eaa7f0d"
+    "value": "d938a71f4f6c368c54abb95bbf58e05856c6ee2e442adaa5ca3ffdd04e8eb909ab4be5e879e542703cea4f598af9af20bafe2ecb34b3dddf10b39dd15987960a"
   },
   "bundles": [
     "xuper-plugin/kino-plugin-kino-resolver"
